@@ -1,0 +1,45 @@
+# Local toolchains and dependencies
+.espressif/
+tools/
+vendor/
+research/_cad/
+firmware/ble_scanner/managed_components/
+
+# ESP-IDF build output
+firmware/ble_scanner/build/
+firmware/ble_scanner/dist/
+firmware/ble_scanner/tmp/
+firmware/ble_scanner/sdkconfig.old
+
+# Generated firmware and factory backups
+backups/
+dist/
+*.bin
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Logs and temporary diagnostics
+*.log
+*.tmp
+diagnostics/*.log
+
+# Generated CAD and research artifacts
+cad/*.step
+cad/*.stl
+cad/*.glb
+cad/*.png
+cad/*.zip
+research/*.dwg
+research/*.stp
+research/*.jpeg
+research/*.jpg
+research/*.pdf
+research/*.txt
+enclosure-layout.glb
+enclosure-layout.preview.png
+
+# Downloaded reference galleries
+myszomk/
+ozon_case_gallery*/

@@ -1,0 +1,11 @@
+menu "Application memory settings"
+
+config LV_MEM_POOL_INCLUDE
+    string "Header providing the LVGL memory pool allocator"
+    default "../../../../main/lv_psram.h"
+    depends on SPIRAM
+    help
+        LVGL uses a dedicated PSRAM pool so Wi-Fi, BLE and TLS retain
+        enough internal RAM. Display DMA buffers remain internal.
+
+endmenu

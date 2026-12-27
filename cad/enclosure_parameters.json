@@ -1,0 +1,88 @@
+{
+  "units": "mm",
+  "enclosure": {
+    "width": 170.0,
+    "height": 120.0,
+    "base_height": 38.0,
+    "wall": 2.4,
+    "floor": 2.4,
+    "lid_thickness": 2.4,
+    "outer_radius": 5.0,
+    "corner_post_offset": 10.0,
+    "corner_post_diameter": 8.0,
+    "corner_pilot_diameter": 2.5,
+    "lid_screw_clearance": 3.2,
+    "lid_counterbore_diameter": 6.5,
+    "lid_counterbore_depth": 1.2
+  },
+  "display": {
+    "lens_origin_xy": [12.0, 13.78],
+    "lens_width": 61.0,
+    "lens_height": 92.44,
+    "lens_radius": 2.5,
+    "lens_thickness": 0.7,
+    "lens_recess_clearance": 0.3,
+    "lens_recess_depth": 0.8,
+    "window_width": 49.56,
+    "window_height": 74.04,
+    "window_clearance": 0.4,
+    "pcb_width_portrait": 54.5,
+    "pcb_height_portrait": 78.0,
+    "pcb_thickness": 1.6,
+    "pcb_top_offset_from_lens": 9.49,
+    "pcb_side_offset_from_lens": 3.25,
+    "front_to_component_surface": 7.2177,
+    "mount_hole_diameter": 3.75,
+    "mount_post_diameter": 7.0,
+    "mount_pilot_diameter": 2.5
+  },
+  "modem": {
+    "origin_xyz": [90.0, 10.0, 8.4],
+    "width": 65.0,
+    "height": 30.5,
+    "pcb_thickness_assumed": 1.6,
+    "hole_diameter_assumed": 3.0,
+    "hole_centers_xy": [[3.5, 3.8], [61.5, 3.8], [3.5, 27.0], [61.5, 27.0]],
+    "standoff_diameter": 7.0,
+    "standoff_pilot_diameter": 2.5
+  },
+  "solar": {
+    "origin_xyz": [90.0, 54.0, 8.4],
+    "width": 65.15,
+    "height": 56.21,
+    "pcb_thickness_assumed": 1.6,
+    "overall_height": 22.9,
+    "hole_diameter": 3.0,
+    "hole_centers_xy_calculated": [[3.575, 3.505], [61.575, 3.505], [3.575, 52.705], [61.575, 52.705]],
+    "standoff_diameter": 7.0,
+    "standoff_pilot_diameter": 2.5
+  },
+  "service_features": {
+    "bottom_windows": [
+      {"name": "NEXTION_USB_CABLE", "x_center": 42.5, "z_center": 31.6, "width": 12.0, "height": 8.0, "status": "XY from STEP; cable access, not panel-mount USB"},
+      {"name": "MODEM_AUDIO_ESTIMATED", "x_center": 132.0, "z_center": 12.0, "width": 12.0, "height": 9.0, "status": "estimated; measure before printing"},
+      {"name": "MODEM_USB_ESTIMATED", "x_center": 146.0, "z_center": 12.0, "width": 11.0, "height": 8.0, "status": "estimated; measure before printing"}
+    ],
+    "solar_top_service_window": {"x_center": 123.0, "z_center": 22.0, "width": 62.0, "height": 14.0, "status": "shared cable/service opening; individual connector positions require measurement"},
+    "antenna_holes": {"y_positions": [25.0, 85.0], "z_center": 18.0, "diameter": 5.5, "status": "optional bulkhead pigtail holes"},
+    "solar_lid_access_estimated": {
+      "boot_hole_xy": [146.0, 104.0],
+      "boot_hole_diameter": 5.0,
+      "battery_switch_center_xy": [135.0, 57.0],
+      "battery_switch_slot_xy": [12.0, 5.0],
+      "battery_led_centers_xy": [[109.0, 59.0], [113.0, 59.0], [117.0, 59.0], [121.0, 59.0]],
+      "battery_led_hole_diameter": 2.2
+    }
+  },
+  "exploded_lid_offset_z": 70.0,
+  "exploded_display_offset_z": 32.0,
+  "unverified_parameters": [
+    "A7670E PCB thickness and mounting-hole diameter are assumed.",
+    "A7670E audio/USB wall-window coordinates are estimated and must be measured.",
+    "Solar PCB thickness is assumed; overall module height 22.9 mm is official.",
+    "Solar hole edge offsets are calculated from symmetric placement.",
+    "Solar lid button/LED positions are estimated and must be measured.",
+    "Wall openings provide cable/service access; onboard connectors are not panel-mounted.",
+    "No tolerances, screw inserts, cable bend analysis, or print-support optimization are finalized."
+  ]
+}
